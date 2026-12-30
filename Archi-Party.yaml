@@ -1,0 +1,39 @@
+name: PartyAnimal
+description: Example config for Archi-Party
+game: Archi-Party
+requires:
+  version: 0.6.7
+
+Archi-Party:
+  # How many challenges of each difficulty (0 to 50). Each one is a check.
+  easy_challenges: 8
+  medium_challenges: 6
+  hard_challenges: 4
+
+  # How many are unlocked before you receive any Challenge Cards (1 to 10).
+  starting_challenges: 3
+
+  # Your own challenges, in "quotes". These are always picked before the built-in ones.
+  # Leave a list as [] to only use the built-in challenges.
+  custom_easy_challenges:
+    - "Pet the nearest animal"
+    - "Tell us your best joke"
+  custom_medium_challenges:
+    - "Call your grandma"
+  custom_hard_challenges: []
+
+  # true: never use the built-in challenges.
+  custom_challenges_only: false
+
+  # Who does each challenge?
+  #   team_picks: nobody is named, you decide as they come up
+  #   take_turns: dealt out evenly to the party_members below
+  #   finder: whoever finds the Challenge Card does the challenge it unlocks
+  challenge_assignment: team_picks
+
+  # Only used by take_turns. Leave as [] to use the other players' slot names.
+  party_members: []
+
+  # Remove the # from the next two lines to keep other players' important items out of your hard challenges.
+  # exclude_locations:
+  #   - "Hard Challenges"
