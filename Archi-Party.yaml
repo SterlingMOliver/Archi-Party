@@ -19,7 +19,7 @@ Archi-Party:
     - "Pet the nearest animal"
     - "Tell us your best joke"
   custom_medium_challenges:
-    - "Call your grandma"
+    - "Call a relative"
   custom_hard_challenges: []
 
   # true: never use the built-in challenges.
