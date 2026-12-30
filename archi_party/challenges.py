@@ -72,7 +72,7 @@ BUILT_IN_CHALLENGES: dict[str, list[str]] = {
         "Speak only in questions for five minutes",
         "Wear your shirt inside out until your next challenge",
         "Clean your keyboard, mouse or controller",
-        "Draw another player's game from memory and have them guess what it is",
+        "Draw another random player's game from memory and have them guess what it is",
         "Text someone you haven't talked to in six months",
         "Fold a paper crane",
         "Win a game of tic-tac-toe, checkers or chess against a person",
